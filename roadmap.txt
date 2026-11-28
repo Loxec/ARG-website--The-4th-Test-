@@ -1,0 +1,164 @@
+# THE 4TH TEST
+## ROADMAP 2 — VERSION ÉTENDUE
+
+**Projet :** THE 4TH TEST  
+**Organisation centrale :** IAR — Institute for Anomalous Research  
+**Programme principal :** T-Master  
+**Classification :** INTERNAL DEVELOPMENT
+
+---
+
+### PHASE 01 — THE DOCUMENT
+
+**Objectif :** Introduire l'IAR.
+
+Publication d'un premier document dans le groupe de discussion.
+
+- Présentation de l'Institute for Anomalous Research.
+- Découverte de son histoire et de ses différents départements.
+- Présentation de ses activités officielles.
+- Présence d'une référence vers un document disponible sur le site Internet.
+
+### PHASE 02 — THE WEBSITE
+
+**Objectif :** Faire découvrir les archives de l'IAR.
+
+Les participants accèdent au site institutionnel.
+
+- Présentation détaillée de l'organisation.
+- Découverte des différents programmes de recherche.
+- Consultation de certaines archives.
+- Accès à plusieurs documents institutionnels.
+- Présence de références vers des documents encore inaccessibles.
+
+### PHASE 03 — THE VIDEO
+
+**Objectif :** Introduire T-Master.
+
+Les participants découvrent une vidéo classifiée présentant plusieurs incidents associés au programme.
+
+- Présentation de scènes de crimes fictives.
+- Découverte des conséquences des infections par T-Master.
+- Apparition d'enregistrements et de preuves.
+- Introduction du comportement anormal du programme lors des tentatives d'inspection.
+
+### PHASE 04 — DOCUMENT P2
+
+**Objectif :** Révéler la nature de T-Master.
+
+Découverte du rapport informatique IAR-IT-004.
+
+- Présentation détaillée du programme.
+- Origine supposée de son nom.
+- Description de son comportement informatique.
+- Conséquences matérielles des tentatives d'analyse.
+- Informations complémentaires sur les incidents précédents.
+
+### PHASE 05 — THE PROGRAM
+
+**Objectif :** Faire interagir les participants avec T-Master.
+
+Mise à disposition d'un programme informatique développé en Rust.
+
+- Exécutable portable au format `.exe`.
+- Interface inspirée des anciens terminaux.
+- Consultation de journaux fictifs.
+- Découverte de nouveaux indices.
+- Progression vers la dernière étape.
+
+Le programme est entièrement inoffensif et ne réalise aucune opération destructive sur les machines des participants.
+
+### PHASE 06 — THE IMAGE
+
+**Objectif :** Conclure la première partie de l'ARG.
+
+Tous les participants ayant téléchargé le programme reçoivent une fenêtre spéciale.
+
+**ACQUIRE TARGET**
+
+Une procédure d'acquisition de cible est présentée.
+
+Deux conclusions sont possibles :
+
+**ENDING A — TARGET ACQUIRED**
+
+Les participants ne parviennent pas à interrompre la procédure.
+
+- T-Master confirme l'acquisition de sa cible.
+- Une dernière image est révélée.
+- L'image représente le serveur Minecraft RP.
+- La première partie de l'ARG semble terminée.
+
+**ENDING B — TARGET DENIED**
+
+Les participants réussissent à interrompre la procédure.
+
+- L'acquisition est annulée.
+- Des archives supplémentaires deviennent accessibles.
+- Une information confidentielle est révélée.
+- Les participants débloquent la fin secrète.
+
+---
+
+# PHASE 07 — THE AFTERMATH
+
+**Objectif :** Faire découvrir que l'ARG n'est pas réellement terminé.
+
+Les participants rejoignent le serveur Minecraft RP.
+
+Au départ, aucune anomalie particulière n'est visible.
+
+- Début de la survie normale.
+- Découverte du serveur.
+- Construction et exploration.
+- Interactions habituelles entre joueurs.
+
+Cependant, plusieurs éléments liés à l'IAR et à T-Master ont été dissimulés dans le monde.
+
+### PHASE 08 — THE ANOMALIES
+
+**Objectif :** Réintroduire progressivement le mystère.
+
+Les joueurs commencent à découvrir des éléments inhabituels.
+
+- Documents de l'IAR dissimulés dans certaines structures.
+- Références aux anciens rapports.
+- Installations abandonnées.
+- Messages et archives inconnus.
+- Indices faisant référence aux événements précédents.
+
+Les découvertes permettent progressivement de reconstituer la suite de l'histoire.
+
+### PHASE 09 — THE DISCOVERY
+
+**Objectif :** Révéler le véritable lien entre T-Master et le serveur.
+
+Les participants comprennent que le serveur n'a pas été désigné comme cible au hasard.
+
+- Découverte de nouvelles archives.
+- Connexion des indices issus de l'ARG initial.
+- Révélation progressive du rôle du serveur.
+- Découverte de la véritable signification du quatrième test.
+
+### PHASE 10 — THE TRUE ENDING
+
+**Objectif :** Révéler la véritable conclusion de THE 4TH TEST.
+
+Les participants atteignent le dernier élément de l'enquête.
+
+La vérité concernant le TEST 04 est finalement révélée.
+
+Les événements de l'ARG, les archives de l'IAR et les découvertes effectuées sur le serveur prennent leur véritable signification.
+
+**FIN DE THE 4TH TEST.**
+
+---
+
+## NOTES DE PRODUCTION
+
+- Maintenir une cohérence entre tous les documents.
+- Préserver une chronologie interne complète.
+- Préparer les deux fins alternatives.
+- Assurer la continuité narrative entre les plateformes.
+- Concevoir les indices Minecraft avant le lancement de la phase 07.
+- Prévoir une progression accessible pour les joueurs, sans rendre les découvertes principales arbitrairement difficiles.

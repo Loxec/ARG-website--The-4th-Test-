@@ -1,0 +1,17 @@
+{
+  "iar": [
+    "IAR-WEB-001.json",
+    "IAR-ARCH-011.json"
+  ],
+  "t-master": [
+    "IAR-OBS-001.json",
+    "IAR-IT-004.json",
+    "IAR-OBS-002.json",
+    "IAR-TECH-006.json",
+    "IAR-TEST-004.json",
+    "IAR-IT-009.json"
+  ],
+  "archives-discontinuees": [
+    "IAR-IA-017.json"
+  ]
+}

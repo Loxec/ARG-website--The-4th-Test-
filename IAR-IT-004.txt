@@ -1,0 +1,46 @@
+# RAPPORT D'INCIDENT — T-MASTER
+
+**Référence :** IAR-IT-004  
+**Classification :** CONFIDENTIEL  
+**Objet :** Identification et analyse préliminaire du programme malveillant T-Master  
+**Statut :** Enquête en cours
+
+### 1. Identification du programme
+
+Le programme désigné sous le nom de **T-Master** est identifié comme un logiciel malveillant présentant des caractéristiques inhabituelles.
+
+La lettre « T » de sa dénomination ferait référence au terme *Teapot* (théière), en référence aux théières à double sortie historiquement associées à certaines méthodes d'empoisonnement employées par des espions.
+
+L'origine exacte de cette appellation demeure inconnue.
+
+### 2. Comportement observé
+
+Contrairement aux chevaux de Troie conventionnels, T-Master semble présenter des effets dépassant le cadre habituel d'une infection informatique.
+
+Plusieurs victimes présumées ont rapporté avoir reçu des photographies les représentant dans des circonstances particulièrement graves, impliquant notamment des blessures physiques.
+
+Les personnes concernées ont affirmé ne jamais avoir vécu les événements représentés sur ces images.
+
+Un élément particulièrement préoccupant a été relevé lors de l'analyse des témoignages : plusieurs jours après réception des photographies, les victimes ont trouvé la mort dans des circonstances correspondant aux événements précédemment représentés.
+
+À ce stade de l'enquête, aucun mécanisme permettant d'expliquer cette corrélation n'a pu être établi.
+
+### 3. Comportement lors des tentatives d'analyse
+
+Les observations recueillies indiquent que toute tentative d'inspection de T-Master semble déclencher un comportement anormal du programme.
+
+Lors de ces tentatives, une activité informatique particulièrement élevée a été constatée, accompagnée d'une augmentation importante de la température du processeur.
+
+Dans certains cas rapportés, cette surchauffe aurait entraîné la défaillance définitive du matériel, interrompant ainsi toute possibilité d'analyse.
+
+Il demeure impossible de déterminer si ce comportement constitue un mécanisme de protection volontaire ou une conséquence indirecte du fonctionnement du programme.
+
+### 4. Conclusion provisoire
+
+T-Master constitue un cas informatique non conventionnel, dont les propriétés dépassent actuellement le cadre des menaces numériques documentées.
+
+La relation supposée entre la réception des photographies et les décès ultérieurs demeure inexpliquée.
+
+**L'origine, les capacités réelles et les intentions du programme restent indéterminées.**
+
+Toute nouvelle observation devra faire l'objet d'un rapport distinct.

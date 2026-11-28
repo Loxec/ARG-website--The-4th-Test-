@@ -1,0 +1,74 @@
+# IAR — INSTITUTE FOR ANOMALOUS RESEARCH
+
+**DOCUMENT :** IAR-GEN-001  
+**CATÉGORIE :** Présentation institutionnelle  
+**CLASSIFICATION :** PUBLIC ACCESS  
+**STATUT :** ORGANISATION ACTIVE
+
+---
+
+## 1. Présentation générale
+
+L'Institute for Anomalous Research (IAR) est un institut de recherche indépendant fondé en 1986, spécialisé dans l'étude, l'observation et la documentation de phénomènes scientifiques inexpliqués.
+
+Depuis sa création, l'institut concentre ses activités sur l'identification de comportements physiques et informationnels ne correspondant pas aux modèles scientifiques actuellement établis.
+
+L'IAR mène ses recherches dans plusieurs domaines, notamment l'informatique expérimentale, l'analyse des données, les phénomènes électromagnétiques et l'étude des anomalies observationnelles.
+
+## 2. Objectifs
+
+Les principaux objectifs de l'institut sont les suivants :
+
+- Identifier et documenter les phénomènes anormaux.
+- Développer des méthodes d'observation et d'analyse.
+- Étudier les comportements inhabituels de certains systèmes.
+- Constituer des archives scientifiques à long terme.
+- Améliorer la compréhension des phénomènes encore inexpliqués.
+
+L'institut considère que toute anomalie constitue une opportunité d'approfondissement des connaissances scientifiques.
+
+## 3. Organisation interne
+
+Les activités de l'IAR sont réparties entre plusieurs départements :
+
+**RESEARCH DEPARTMENT**
+
+Chargé de l'identification et de l'étude des phénomènes signalés.
+
+**TECHNICAL DEPARTMENT**
+
+Responsable de l'infrastructure informatique et des équipements expérimentaux.
+
+**OBSERVATION DEPARTMENT**
+
+Chargé de la collecte, de la conservation et de l'analyse des données.
+
+**TESTING DEPARTMENT**
+
+Responsable de la conduite et du suivi des protocoles expérimentaux.
+
+## 4. Programmes de recherche
+
+Les projets de recherche de l'institut sont organisés sous forme de programmes numérotés.
+
+Chaque programme dispose d'une documentation indépendante, comprenant ses objectifs, ses observations et ses conclusions.
+
+Certains programmes peuvent faire l'objet de restrictions d'accès lorsque leur contenu nécessite une confidentialité particulière.
+
+## 5. Déclaration institutionnelle
+
+L'Institute for Anomalous Research s'engage à poursuivre ses recherches dans le respect de la rigueur scientifique et de la conservation des connaissances.
+
+L'institut considère que l'absence d'explication ne constitue pas une preuve d'impossibilité.
+
+**IAR — Institute for Anomalous Research**
+
+*"Understanding requires observation."*
+
+---
+
+**FIN DU DOCUMENT**
+
+Référence documentaire : IAR-WEB-001
+Référence siteweb      : 
+Mot de passe           : 001IARw (not needed)

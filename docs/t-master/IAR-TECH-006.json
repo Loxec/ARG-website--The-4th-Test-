@@ -1,0 +1,9 @@
+{
+  "password": "C8!mZ3@fK6#uR1w",
+  "text": [
+    "IAR-TECH-006 — RAPPORT DE MAINTENANCE 17-B\nDépartement : Technique\nClassification : Interne\nObjet : Baie de stockage secondaire",
+    "L'intervention avait pour seul objectif le remplacement d'un ventilateur défectueux dans la baie 17-B. Le matériel a été débranché avant ouverture, conformément à la procédure habituelle.",
+    "À la remise sous tension, l'écran de diagnostic a affiché un répertoire nommé TEST_04, absent de l'inventaire de la veille. Le contenu n'a pas été ouvert. L'horloge de la console indiquait 04:04, alors que l'heure de référence était 02:16.",
+    "La baie fonctionne désormais normalement. Aucun fichier de diagnostic ne subsiste sur la console. L'équipe demande que le journal papier soit conservé avec le rapport IAR-IT-004."
+  ]
+}
