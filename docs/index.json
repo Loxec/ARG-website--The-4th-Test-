@@ -12,6 +12,7 @@
     "IAR-IT-009.json"
   ],
   "archives-discontinuees": [
-    "IAR-IA-017.json"
+    "IAR-IA-017.json",
+    "IAR-IA-010.json"
   ]
 }
